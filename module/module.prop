@@ -1,0 +1,6 @@
+id=gameboost_lite
+name=GameBoost Lite
+version=v1.2
+versionCode=3
+author=You
+description=Performance governor and high refresh rate only while a listed game is on screen. Thermal protection untouched.

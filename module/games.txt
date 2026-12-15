@@ -1,0 +1,8 @@
+com.mobile.legends
+com.tencent.ig
+com.dts.freefireth
+com.dts.freefiremax
+com.activision.callofduty.shooter
+com.riotgames.league.wildrift
+com.miHoYo.GenshinImpact
+com.roblox.client
