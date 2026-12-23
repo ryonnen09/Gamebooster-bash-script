@@ -59,11 +59,21 @@ module/            Everything that goes inside the flashable zip
 docs/              Explanation of every file and how the module works
 scripts/           build.sh (make the zip) and validate.sh (lint/check)
 .github/workflows/ CI: validate on push, attach zip to tagged releases
+.vibe/plugins/     Vibe Code plugins
 update.json        Magisk in-app update metadata
 CHANGELOG.md       Version history
 ```
 
 Start with [`docs/FILES.md`](docs/FILES.md) for a file-by-file explanation, or [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md) for the runtime flow.
+
+## Delegate Squad plugin
+
+This repository also includes a Vibe Code plugin at `.vibe/plugins/delegate-squad/`. It answers simple questions directly and delegates non-trivial work to specialist subagents:
+
+- `delegate-squad:code-reviewer` — read-only code review.
+- `delegate-squad:verifier` — runs relevant tests or checks and returns a verdict.
+
+To use it, trust this folder in Vibe Code and run `/reload-plugins`. The delegation skill is `delegate-when-useful`.
 
 ## Build from source
 
