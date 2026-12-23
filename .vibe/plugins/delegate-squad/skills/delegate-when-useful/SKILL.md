@@ -1,7 +1,6 @@
 ---
 name: delegate-when-useful
 description: Use for non-trivial coding, debugging, code review, or verification tasks that benefit from an independent specialist subagent. Do not use for simple questions or direct answers.
-user-invocable: true
 ---
 
 # Delegate when useful

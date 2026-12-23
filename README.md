@@ -68,12 +68,15 @@ Start with [`docs/FILES.md`](docs/FILES.md) for a file-by-file explanation, or [
 
 ## Delegate Squad plugin
 
-This repository also includes a Vibe Code plugin at `.vibe/plugins/delegate-squad/`. It answers simple questions directly and delegates non-trivial work to specialist subagents:
+This repository also includes the Delegate Squad plugin at `.vibe/plugins/delegate-squad/`. It answers simple questions directly and delegates non-trivial work to specialist subagents:
 
 - `delegate-squad:code-reviewer` — read-only code review.
 - `delegate-squad:verifier` — runs relevant tests or checks and returns a verdict.
 
-To use it, trust this folder in Vibe Code and run `/reload-plugins`. The delegation skill is `delegate-when-useful`.
+The delegation skill is `delegate-when-useful`.
+
+- **Vibe Code**: trust this folder and run `/reload-plugins`.
+- **Claude Code**: paste `https://github.com/ryonnen09/Gamebooster-bash-script` into **Add Marketplace**, then install `delegate-squad`. You can also run `/plugin marketplace add ryonnen09/Gamebooster-bash-script` followed by `/plugin install delegate-squad@gameboost-lite`.
 
 ## Build from source
 

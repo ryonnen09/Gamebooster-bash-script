@@ -1,0 +1,7 @@
+{
+  "name": "delegate-squad",
+  "description": "Delegates non-trivial work to code-review and verification subagents.",
+  "author": {
+    "name": "ryonnen09"
+  }
+}
