@@ -59,11 +59,24 @@ module/            Everything that goes inside the flashable zip
 docs/              Explanation of every file and how the module works
 scripts/           build.sh (make the zip) and validate.sh (lint/check)
 .github/workflows/ CI: validate on push, attach zip to tagged releases
+.vibe/plugins/     Vibe Code plugins
 update.json        Magisk in-app update metadata
 CHANGELOG.md       Version history
 ```
 
 Start with [`docs/FILES.md`](docs/FILES.md) for a file-by-file explanation, or [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md) for the runtime flow.
+
+## Delegate Squad plugin
+
+This repository also includes the Delegate Squad plugin at `.vibe/plugins/delegate-squad/`. It answers simple questions directly and delegates non-trivial work to specialist subagents:
+
+- `delegate-squad:code-reviewer` — read-only code review.
+- `delegate-squad:verifier` — runs relevant tests or checks and returns a verdict.
+
+The delegation skill is `delegate-when-useful`.
+
+- **Vibe Code**: trust this folder and run `/reload-plugins`.
+- **Claude Code**: paste `https://github.com/ryonnen09/Gamebooster-bash-script` into **Add Marketplace**, then install `delegate-squad`. You can also run `/plugin marketplace add ryonnen09/Gamebooster-bash-script` followed by `/plugin install delegate-squad@gameboost-lite`.
 
 ## Build from source
 

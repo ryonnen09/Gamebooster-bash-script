@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "delegate-squad",
+  "version": "1.0.0",
+  "description": "Delegates non-trivial work to code-review and verification subagents.",
+  "license": "MIT",
+  "extensions": {
+    "ai.mistral.vibe": {
+      "schemaVersion": 1,
+      "displayName": "Delegate Squad",
+      "toolNamespace": "delegate_squad"
+    }
+  }
+}

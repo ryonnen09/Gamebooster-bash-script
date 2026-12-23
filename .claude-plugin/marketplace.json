@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "gameboost-lite",
+  "description": "Plugins for GameBoost Lite.",
+  "owner": {
+    "name": "ryonnen09"
+  },
+  "plugins": [
+    {
+      "name": "delegate-squad",
+      "source": "./.vibe/plugins/delegate-squad",
+      "description": "Delegates non-trivial work to code-review and verification subagents."
+    }
+  ]
+}
